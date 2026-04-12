@@ -118,13 +118,13 @@ Seven separate multiple linear regression models were built, each designed to an
 
 | Model | What It Predicts | Why |
 |-------|-----------------|-----|
-| **Case 1** | `Log_Price` (all features) | The primary model. Which features best predict what a home actually sells for? |
-| **Case 2** | `Log_Price` (no listing price) | What drives prices when you remove the listed price? This isolates property and market characteristics. |
-| **Case 3** | `Log_Price` (selected features) | A reduced model to test which subset of variables still maintains high accuracy. |
-| **Case 4** | `Log_Listed_Price` | What influences how sellers price their homes? This captures listing strategy. |
-| **Case 5** | `Log_Listed_Price` (reduced) | Same as Case 4 but with fewer features to test robustness. |
-| **Case 6** | `Log_Price` (minimal features) | A minimal model using only environmental and temporal features to isolate their impact. |
-| **Case 7** | `Log_Ratio` (sale/list) | Do homes sell above or below asking, and what drives the difference? This captures market temperature. |
+| **1** | `Log_Price` (all features) | The primary model. Which features best predict what a home actually sells for? |
+| **2** | `Log_Price` (no listing price) | What drives prices when you remove the listed price? This isolates property and market characteristics. |
+| **3** | `Log_Price` (selected features) | A reduced model to test which subset of variables still maintains high accuracy. |
+| **4** | `Log_Listed_Price` | What influences how sellers price their homes? This captures listing strategy. |
+| **5** | `Log_Listed_Price` (reduced) | Same as Case 4 but with fewer features to test robustness. |
+| **6** | `Log_Price` (minimal features) | A minimal model using only environmental and temporal features to isolate their impact. |
+| **7** | `Log_Ratio` (sale/list) | Do homes sell above or below asking, and what drives the difference? This captures market temperature. |
 
 ### How the Models Were Built
 
